@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockups móviles | TecnoPC Conecta</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#17283e;background:#e9eff6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(150deg,#ecf4fc,#d8e5f5);display:flex;flex-direction:column;align-items:center}
+.pagehead{width:100%;padding:16px 22px;background:#102b4c;color:#fff;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+.pagehead strong{font-size:21px}.pagehead span{font-size:12px;color:#bbd8fa}
+.layout{display:flex;gap:25px;align-items:flex-start;justify-content:center;flex-wrap:wrap;margin:25px auto;padding:0 12px;max-width:1000px}
+.phone{width:354px;min-height:690px;background:#fff;border:10px solid #111827;border-radius:34px;box-shadow:0 15px 46px #102d4c33;overflow:hidden}
+.status{height:24px;background:#0e2f56;color:#fff;text-align:center;font-size:11px;padding:5px}
+.top{background:#0e2f56;color:#fff;padding:16px 17px 21px;min-height:72px}
+.top h1{font-size:21px;margin:2px 0 0}.top p{font-size:12px;color:#c5dfff;margin:8px 0 0}
+.content{padding:17px 15px 82px;min-height:535px;position:relative}
+.screen{display:none;animation:enter .2s ease}.screen.active{display:block}
+@keyframes enter{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+button{cursor:pointer;font:inherit}
+.btn{background:#0969c7;border:0;border-radius:9px;color:#fff;padding:11px 13px;font-weight:bold}
+.btn.secondary{background:#e5f0fc;color:#135493}
+.btn.link{background:transparent;color:#1258a0;padding:8px}
+.btn.full{width:100%}.muted{color:#66788a;font-size:13px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.tile{padding:23px 9px;background:#eaf3ff;color:#143a66;border:1px solid #d5e6f6;border-radius:11px;text-align:center;font-weight:bold}
+.tile .emoji{font-size:26px;display:block;margin-bottom:8px}
+input{width:100%;height:40px;border:1px solid #b2c3d9;border-radius:9px;padding:9px}
+.product{padding:11px;display:flex;align-items:center;gap:12px;border:1px solid #e0e8f2;border-radius:11px;background:#fff;margin:9px 0;text-align:left;width:100%}
+.illustration{width:70px;height:65px;display:grid;place-items:center;font-size:33px;border-radius:9px;background:#e1efff;flex-shrink:0}
+.product strong{font-size:13px;display:block}.price{color:#0969c7;font-weight:bold;margin-top:5px;display:block}
+.back{border:0;background:transparent;color:white;font-size:13px;cursor:pointer;padding:0;margin-bottom:5px}
+.hero{height:170px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#d9eafd,#eef6ff);font-size:90px}
+.pill{display:inline-block;border-radius:20px;padding:5px 10px;background:#ddf6e7;color:#167242;font-weight:bold;font-size:12px}
+.item{border:1px solid #dfe8f0;border-radius:10px;padding:13px;margin:11px 0}
+.item h3{font-size:14px;margin:0 0 8px}.item p{font-size:12px;color:#64748b;margin:0}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.total{border-top:1px solid #dde9f4;margin-top:25px;padding-top:16px}
+.tabbar{height:65px;background:#fff;position:absolute;bottom:0;left:0;right:0;border-top:1px solid #e2e9f0;display:flex;align-items:center;justify-content:space-around}
+.tabbar button{border:0;background:transparent;color:#48637e;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tabbar span{font-size:20px}
+.info{width:285px;background:#fff;border:1px solid #d3e2f1;padding:20px;border-radius:15px;line-height:1.45}
+.info h2{margin-top:0;color:#123963;font-size:18px}.info p,.info li{font-size:14px}
+.info ol{padding-left:20px}.note{background:#fff6df;padding:11px;border-radius:8px;font-size:12px}
+</style>
+</head>
+<body>
+<header class="pagehead"><strong>◈ TecnoPC Conecta</strong><span>APTC106 · Semana 9 · Mockup navegable sin backend</span></header>
+<div class="layout">
+  <div class="phone" aria-label="Prototipo navegable de aplicación móvil">
+    <div class="status">10:30　●●●　▰</div>
+    <div class="top"><button class="back" id="back" onclick="volver()">‹ Volver</button><h1 id="header-title">TecnoPC Conecta</h1><p id="header-sub">Tu tienda tecnológica especializada</p></div>
+    <div class="content">
+      <section class="screen active" id="inicio">
+        <h2>Bienvenido</h2><p class="muted">Explora componentes, configura tu cotización y consulta su seguimiento.</p>
+        <input aria-label="Buscar productos" placeholder="Buscar productos..." onclick="ir('catalogo')">
+        <div class="tiles">
+          <button class="tile" onclick="ir('catalogo')"><span class="emoji">📦</span>Catálogo</button>
+          <button class="tile" onclick="ir('cotizacion')"><span class="emoji">📄</span>Cotizar</button>
+          <button class="tile" onclick="ir('seguimiento')"><span class="emoji">🧾</span>Mis cotizaciones</button>
+          <button class="tile" onclick="alert('Pantalla de soporte: prevista para una iteración futura.')"><span class="emoji">🎧</span>Soporte</button>
+        </div>
+        <div class="hero" style="height:125px;font-size:58px">🖥️ 💻</div>
+      </section>
+      <section class="screen" id="catalogo">
+        <h2>Catálogo de productos</h2>
+        <input aria-label="Buscar productos de muestra" placeholder="Buscar productos" oninput="filtrar(this.value)">
+        <div id="productos">
+          <button class="product" data-name="notebook lenovo" onclick="ir('detalle')"><span class="illustration">💻</span><span><strong>Notebook Lenovo IdeaPad 3</strong><span class="price">$529.990</span></span>›</button>
+          <button class="product" data-name="tarjeta gráfica rtx 4060" onclick="ir('detalle')"><span class="illustration">🎮</span><span><strong>Tarjeta gráfica RTX 4060</strong><span class="price">$399.990</span></span>›</button>
+          <button class="product" data-name="teclado mecanico" onclick="ir('detalle')"><span class="illustration">⌨️</span><span><strong>Teclado mecánico</strong><span class="price">$49.990</span></span>›</button>
+          <button class="product" data-name="monitor" onclick="ir('detalle')"><span class="illustration">🖥️</span><span><strong>Monitor Full HD</strong><span class="price">$179.990</span></span>›</button>
+        </div>
+      </section>
+      <section class="screen" id="detalle">
+        <div class="hero">💻</div>
+        <h2>Notebook Lenovo IdeaPad 3</h2><h2 class="price">$529.990</h2><span class="pill">En stock · ilustrativo</span>
+        <p class="muted">Equipo de alto rendimiento para estudio y trabajo. Ficha de producto conceptual.</p>
+        <p>Cantidad: 1</p>
+        <button class="btn full" onclick="ir('cotizacion')">Agregar a cotización →</button>
+        <p class="muted">Este mockup representa navegación, no una compra real.</p>
+      </section>
+      <section class="screen" id="cotizacion">
+        <h2>Mi cotización</h2>
+        <div class="item"><div class="flex"><div><h3>Notebook Lenovo IdeaPad 3</h3><p>Cantidad: 1</p></div><b>$529.990</b></div></div>
+        <div class="item"><div class="flex"><div><h3>Tarjeta gráfica RTX 4060</h3><p>Cantidad: 1</p></div><b>$399.990</b></div></div>
+        <div class="total"><div class="flex"><span>Subtotal</span><b>$929.980</b></div><div class="flex" style="margin-top:10px"><span>IVA (19%)</span><b>$176.696</b></div><div class="flex" style="margin-top:14px;color:#005db6"><strong>Total estimado</strong><strong>$1.106.676</strong></div></div>
+        <button style="margin-top:25px" class="btn full" onclick="ir('seguimiento')">Simular envío de cotización →</button>
+        <p class="muted">Valores ficticios para demostrar la vista; no se generan cotizaciones reales.</p>
+      </section>
+      <section class="screen" id="seguimiento">
+        <h2>Mis cotizaciones</h2>
+        <div class="item"><div class="flex"><div><h3>Cotización N.º 00034</h3><p>01 dic 2026</p></div><span class="pill" style="background:#e8efff;color:#1756a0">En evaluación</span></div></div>
+        <div class="item"><div class="flex"><div><h3>Cotización N.º 00033</h3><p>29 nov 2026</p></div><span class="pill">Aprobada</span></div></div>
+        <div class="item"><div class="flex"><div><h3>Cotización N.º 00032</h3><p>27 nov 2026</p></div><span class="pill" style="background:#edf0f4;color:#536172">Cerrada</span></div></div>
+        <p class="muted">Datos de ejemplo; el seguimiento se conectará a servicios web en una fase posterior.</p>
+      </section>
+      <div class="tabbar"><button onclick="ir('inicio')"><span>⌂</span>Inicio</button><button onclick="ir('catalogo')"><span>▣</span>Catálogo</button><button onclick="ir('cotizacion')"><span>▤</span>Cotizar</button><button onclick="ir('seguimiento')"><span>☷</span>Seguimiento</button></div>
+    </div>
+  </div>
+  <aside class="info">
+    <h2>Flujo navegable</h2>
+    <ol><li>Inicio → Catálogo</li><li>Catálogo → Detalle</li><li>Detalle → Cotización</li><li>Cotización → Mis cotizaciones</li><li>Navegación inferior → otras secciones</li></ol>
+    <p>Los controles permiten cambiar entre las cinco vistas, sin realizar operaciones comerciales ni almacenar información.</p>
+    <p class="note"><strong>Estado académico:</strong> mockup interactivo sin conexión al backend. Los productos, precios y cotizaciones son datos ilustrativos.</p>
+    <h2>Integración propuesta</h2>
+    <p>La aplicación móvil consultará servicios API de TecnoPC Conecta para obtener catálogo, inventario y solicitudes de cotización. El panel web gestionará esas entidades sobre una base de datos común. La API y la sincronización móvil están previstas para una etapa posterior.</p>
+  </aside>
+</div>
+<script>
+const titulos={inicio:['TecnoPC Conecta','Tu tienda tecnológica especializada'],catalogo:['Catálogo','Productos informáticos'],detalle:['Detalle del producto','Ficha de producto'],cotizacion:['Mi cotización','Resumen preliminar'],seguimiento:['Mis cotizaciones','Seguimiento de solicitudes']};
+let actual='inicio',previos=[];
+function ir(destino,guardar=true){
+ if(!document.getElementById(destino))return;
+ if(guardar&&destino!==actual)previos.push(actual);
+ document.getElementById(actual).classList.remove('active');
+ document.getElementById(destino).classList.add('active');
+ actual=destino;
+ document.getElementById('header-title').textContent=titulos[destino][0];
+ document.getElementById('header-sub').textContent=titulos[destino][1];
+ document.getElementById('back').style.visibility=destino==='inicio'?'hidden':'visible';
+}
+function volver(){ir(previos.pop()||'inicio',false)}
+function filtrar(q){document.querySelectorAll('#productos .product').forEach(p=>{p.style.display=p.dataset.name.includes(q.toLowerCase())?'flex':'none'})}
+document.getElementById('back').style.visibility='hidden';
+</script>
+</body>
+</html>
