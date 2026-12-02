@@ -1,0 +1,7 @@
+{% extends 'catalogo/base.html' %}
+{% block content %}
+<h1>Confirmar desactivación</h1>
+<p>¿Desactivar <strong>{{ producto.nombre }}</strong> ({{ producto.sku }})?</p>
+<p>El producto dejará de aparecer en el catálogo, pero se conservará en la base de datos.</p>
+<form method="post">{% csrf_token %}<button class="danger" type="submit">Sí, desactivar</button> <a href="{% url 'producto_detalle' producto.pk %}">Cancelar</a></form>
+{% endblock %}
