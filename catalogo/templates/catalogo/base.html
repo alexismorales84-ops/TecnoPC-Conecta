@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TecnoPC Conecta</title>
+<style>
+:root{font-family:Arial,sans-serif;color:#172438;background:#f2f5fa}
+body{margin:0}header{background:#122a49;color:#fff;padding:18px 5%;display:flex;align-items:center;justify-content:space-between}
+header a{color:#fff;text-decoration:none}main{max-width:1000px;margin:32px auto;background:#fff;padding:28px;border-radius:12px;box-shadow:0 4px 20px #132b4910}
+h1{margin-top:0}a{color:#1559a5}.btn,button{display:inline-block;padding:10px 15px;background:#1f5c98;color:white;text-decoration:none;border:0;border-radius:6px;cursor:pointer}
+.danger{background:#b53838}.muted{color:#5f6975}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}table{border-collapse:collapse;width:100%}
+th,td{padding:12px;text-align:left;border-bottom:1px solid #e4e9ef}th{background:#e9f0f8}
+input,select,textarea{padding:9px;border:1px solid #aeb9c6;border-radius:5px;max-width:100%;box-sizing:border-box}
+form p{display:flex;flex-direction:column;gap:6px}ul.errorlist{color:#b53838}
+.message{background:#e6f4e8;padding:12px;border-radius:6px}
+@media(max-width:650px){main{margin:12px;padding:15px}table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<header><div><strong>TecnoPC Conecta</strong> · Gestión de catálogo</div>
+<nav>{% if user.is_authenticated %}{{ user.username }} <form action="{% url 'logout' %}" method="post" style="display:inline">{% csrf_token %}<button type="submit">Salir</button></form>{% endif %}</nav>
+</header>
+<main>{% for m in messages %}<p class="message">{{ m }}</p>{% endfor %}{% block content %}{% endblock %}</main>
+</body>
+</html>
