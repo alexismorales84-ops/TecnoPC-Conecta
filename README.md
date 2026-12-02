@@ -33,6 +33,6 @@ Abrir http://127.0.0.1:8000/admin/ para crear una categoría y http://127.0.0.1:
 
 ## Entrega Semana 9
 
-El informe debe contener la URL pública del repositorio, mockups móviles con navegación y una propuesta detallada de integración web/móvil, además de incorporar la mejora de Semana 8. Las vistas móviles no requieren lógica de negocio todavía.
+El informe debe contener la URL pública del repositorio, mockups móviles con navegación y una propuesta detallada de integración web/móvil. El último trabajo entregado antes de esta evaluación corresponde a la Semana 6 (CRUD de TecnoPC Conecta); en la Semana 8 no se realizó un trabajo entregable. Por ello, las mejoras de esta iteración se justifican a partir de los resultados de Semana 6, sin atribuir entregables inexistentes a Semana 8. Las vistas móviles no requieren lógica de negocio todavía.
 
 **Aviso:** publicar código en GitHub no equivale a desplegar la aplicación web en Cloud. La publicación Cloud exige configurar variables de entorno y una base de datos persistente. No subir credenciales ni la base SQLite local.
