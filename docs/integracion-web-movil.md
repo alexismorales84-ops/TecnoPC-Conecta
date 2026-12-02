@@ -51,7 +51,7 @@ Interfaz web de administración        Aplicación móvil de clientes
 - **Persistencia Cloud:** evaluar PostgreSQL y migraciones para evitar pérdida de datos en discos efímeros.
 
 ## Relación con el proyecto
-Conserva la continuidad de TecnoPC Conecta (Semana 3), con la primera implementación funcional de productos (Semana 6) y el diseño de navegación móvil (Semana 9). Las mejoras de Semana 8 deberán integrarse una vez verificado su documento fuente.
+Conserva la continuidad de TecnoPC Conecta: propuesta de solución en Semana 3, primera implementación funcional de productos entregada en Semana 6 y diseño de navegación móvil en Semana 9. El estudiante indicó que no se realizó trabajo entregable en Semana 8; por tanto, no se atribuyen resultados ni mejoras a un informe de esa semana. Las mejoras nuevas se sustentan en la implementación y pruebas de Semana 6.
 
 ## Evidencias recomendadas
 - URL del repositorio GitHub y primer commit.
