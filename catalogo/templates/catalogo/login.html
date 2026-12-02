@@ -1,0 +1,6 @@
+{% extends 'catalogo/base.html' %}
+{% block content %}
+<h1>Acceso al catálogo</h1>
+{% if form.errors %}<p class="muted">Credenciales incorrectas. Inténtalo otra vez.</p>{% endif %}
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Ingresar</button></form>
+{% endblock %}
