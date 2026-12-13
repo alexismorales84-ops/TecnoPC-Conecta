@@ -31,13 +31,13 @@ def api_productos(request):
         "productos": datos
     })
 
-origenes_permitidos = {
-    "https://glowing-creponne-0d2d06.netlify.app",
-    "http://localhost:8100",
-    "http://localhost",
-    "https://localhost",
-    "capacitor://localhost",
-}
+    origenes_permitidos = {
+        "https://glowing-creponne-0d2d06.netlify.app",
+        "http://localhost:8100",
+        "http://localhost",
+        "https://localhost",
+        "capacitor://localhost",
+    }
 
     origen = request.headers.get("Origin")
 
